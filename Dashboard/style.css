@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7;
+    padding: 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.containerGraficos {
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.grafico {
+    width: 500px;
+    height: 350px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    background: white;
+    transition: 0.3s;
+}
+
+.grafico h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: rgb(31, 47, 84);
+}
+
+.grafico:hover {
+    transform: translateY(-5px);
+}
